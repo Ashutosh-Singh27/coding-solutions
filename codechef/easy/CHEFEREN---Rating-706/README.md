@@ -54,14 +54,15 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T10:29:10.178Z  
+**Submitted:** 2026-12-02T10:30:13.912Z  
 
 ```py
-# cook your dish here
 t = int(input())
 for _ in range(t):
     n, a, b = map(int, input().split())
-    print(((n + 1) // 2) * a + (n // 2) * b)
+    odd = (n + 1) // 2
+    even = n // 2
+    print(even * a + odd * b)
 ```
 
 ---
