@@ -58,14 +58,14 @@ FAIL
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T18:31:31.511Z  
+**Submitted:** 2026-12-13T18:33:54.380Z  
 
 ```py
 # cook your dish here
 t = int(input())
 for _ in range(t):
-    nums = sorted(map(int, input().split()))
-    print(nums[1])
+    n, x, p = map(int, input().split())
+    print("PASS" if 4 * x - n >= p else "FAIL")
 ```
 
 ---
